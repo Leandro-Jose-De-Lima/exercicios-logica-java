@@ -1,13 +1,27 @@
-# ☕ Lógica de Programação com Java
+# ☕ Logic Programming with Java
 
-Repositório dedicado à resolução de exercícios práticos de lógica de programação utilizando **Java**. Este projeto documenta a minha evolução na resolução de problemas e aplicação de estruturas fundamentais de software como estudante de Ciência da Computação.
+Repository dedicated to solving practical logic programming exercises using **Java**. This project documents my progress in problem-solving and applying fundamental software structures as a Computer Science student.
 
-## 📂 Arquitetura e Estrutura
+## 📂 Architecture and Structure
 
-O código foi refatorado e organizado em pacotes (*packages*) para manter a separação de responsabilidades e seguir as convenções oficiais da linguagem (como o uso rigoroso do padrão *PascalCase*):
+The code was refactored and organized into packages to maintain separation of concerns and follow official language conventions (such as the strict use of the *PascalCase* standard):
 
-* **`condicionais/`**: Exercícios focados em estruturas de controle de fluxo e tomada de decisão (`if`, `else`, `switch`). Inclui validadores numéricos, calculadoras de intervalos e menus interativos.
-* **`sequenciais/`**: Códigos voltados para a entrada, processamento e saída de dados de forma linear. Foco em cálculos matemáticos geométricos, formatação de dados com `printf` e leitura segura de *inputs* via `Scanner`.
+* **`condicionais/`**: Exercises focused on control flow structures and decision-making (`if`, `else`, `switch`). Includes numeric validators, interval calculators, and interactive menus.
+* **`sequenciais/`**: Codes focused on linear data input, processing, and output. Focuses on geometric mathematical calculations, data formatting with `printf`, and safe input reading via `Scanner`.
+
+## 🚀 Technologies and Applied Concepts
+
+* **Language:** Java
+* **Tools:** IntelliJ IDEA, Git, GitHub
+* **Practiced Concepts:**
+    * Variables, Primitive Types, and Casting
+    * Data reading with `java.util.Scanner`
+    * Localization and Formatting (`java.util.Locale`)
+    * Arithmetic, Relational, and Logical Operators
+    * Clean Code (Meaningful naming of variables and classes)
+
+---
+*Developed with a focus on technical quality and software engineering fundamentals.* 💻
 
 ## 🚀 Tecnologias e Conceitos Aplicados
 
