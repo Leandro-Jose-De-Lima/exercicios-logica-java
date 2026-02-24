@@ -2,7 +2,7 @@ package sequenciais;
 
 import java.util.Scanner;
 
-public class atividade4 {
+public class CalculoDiferenca {
     public static void main(String[] args){
         int A, B , C , D, Di;
         Scanner Sc = new Scanner(System.in);

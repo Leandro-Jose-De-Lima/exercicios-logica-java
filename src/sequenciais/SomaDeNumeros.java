@@ -1,7 +1,9 @@
+package sequenciais;
+
 import java.util.Scanner;
 import java.util.Locale;
 
-public class atividade2 {
+public class SomaDeNumeros {
     public static void main(String[] args){
         Locale.setDefault(Locale.US);
         Scanner Sc = new Scanner(System.in);

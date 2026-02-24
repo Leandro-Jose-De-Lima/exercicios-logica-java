@@ -1,9 +1,10 @@
+package sequenciais;
+
 import java.util.Locale;
 
-import static java.util.Locale.US;
 import static java.util.Locale.setDefault;
 
-public class  Main{
+public class TiposDeDados {
 
     public static void main(String[] args) {
         int  y =32;

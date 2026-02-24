@@ -1,3 +1,5 @@
+package sequenciais;
+
 import java.util.Locale;
 
 public class FormatacaoDeSaida {public static void main(String[] args) {

@@ -3,7 +3,7 @@ package condicionais;
 import java.util.Scanner;
 import java.util.Locale;
 
-public class infelse1 {
+public class VerificadorParImpar {
     public static void main(String[] args) {
         Locale.setDefault(Locale.US);
         Scanner Sc = new Scanner(System.in);

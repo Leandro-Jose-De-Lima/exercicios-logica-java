@@ -3,7 +3,7 @@ package condicionais;
 import java.util.Scanner;
 import java.util.Locale;
 
-public class ifelse {
+public class VerificadorSinal {
     public static void main(String[] args){
         Locale.setDefault(Locale.US);
         Scanner Sc =new Scanner(System.in);

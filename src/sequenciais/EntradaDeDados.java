@@ -1,4 +1,5 @@
-import javax.lang.model.element.Name;
+package sequenciais;
+
 import java.util.Scanner;
 
 public class EntradaDeDados {
